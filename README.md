@@ -1,8 +1,8 @@
-# 📝 Sistema de Registro de Usuarios en PHP
+#  Sistema de Registro de Usuarios en PHP
 
 Este proyecto es una aplicación web sencilla que permite registrar usuarios a través de un formulario. Los datos se almacenan en una base de datos MySQL utilizando PHP y MySQLi. Incluye validación básica, estructura organizada en archivos, y está pensado para ser mejorado con futuras características como login, roles y seguridad avanzada.
 
-## 🚀 Funcionalidades
+##  Funcionalidades
 
 - Registro de usuarios con nombre, correo y contraseña.
 - Conexión segura a la base de datos con MySQLi.
@@ -10,7 +10,7 @@ Este proyecto es una aplicación web sencilla que permite registrar usuarios a t
 - Inserción de datos en una tabla de usuarios.
 - Separación de la lógica PHP y conexión en archivos organizados (`includes/`).
 
-## 🗂️ Estructura del Proyecto
+##  Estructura del Proyecto
 
 ```
 /
@@ -20,14 +20,14 @@ Este proyecto es una aplicación web sencilla que permite registrar usuarios a t
     └── database.php    # Configuración de conexión a la base de datos
 ```
 
-## ⚙️ Requisitos
+##  Requisitos
 
 - Servidor web local como XAMPP, WAMP o MAMP.
 - PHP 7.x o superior.
 - MySQL/MariaDB.
 - Navegador web moderno.
 
-## 🧑‍💻 Instalación y uso
+##  Instalación y uso
 
 1. Clona este repositorio:
    ```bash
@@ -59,18 +59,18 @@ Este proyecto es una aplicación web sencilla que permite registrar usuarios a t
 
 5. Abre el archivo `index.php` desde tu navegador para probar el sistema.
 
-## 🔐 Seguridad (por implementar)
+##  Seguridad (por implementar)
 
 - Hasheo de contraseñas.
 - Validación más robusta del formulario.
 - Protección contra inyecciones SQL.
 - Manejo de sesiones y roles de usuario.
 
-## 📌 Estado del Proyecto
+##  Estado del Proyecto
 
 Este proyecto está en desarrollo. Aún falta implementar autenticación, validaciones avanzadas y mejoras en la seguridad.
 
-## ✨ Autor
+##  Autor
 
 Jorge Alberto Ballestas Morales  
 Estudiante de Análisis y Desarrollo de Software - SENA
